@@ -1,0 +1,449 @@
+{
+  "schemaVersion": 1,
+  "listings": [
+    {
+      "id": "sample-101",
+      "title": "Dhanmondi 2-Bed Flat",
+      "description": "Two-bedroom apartment with a balcony, a separate kitchen, and an elevator in the building.",
+      "area": "Dhanmondi",
+      "address": "Near Dhanmondi Lake, Dhaka",
+      "latitude": 23.7461,
+      "longitude": 90.3742,
+      "propertyType": "APARTMENT",
+      "bedrooms": 2,
+      "bathrooms": 2,
+      "floorAreaSqFt": 1050,
+      "monthlyRent": 24000,
+      "expenses": {
+        "monthlyServiceCharge": 2500,
+        "monthlyUtilitiesEstimate": 1800,
+        "monthlyParkingFee": 0,
+        "securityDeposit": 48000
+      },
+      "facilities": [
+        "ELEVATOR",
+        "BALCONY",
+        "SECURITY"
+      ],
+      "availability": "AVAILABLE",
+      "imageUrls": [],
+      "videoUrl": null,
+      "createdAt": "2026-11-18T08:00:00Z",
+      "updatedAt": "2026-11-19T09:30:00Z"
+    },
+    {
+      "id": "sample-102",
+      "title": "Mirpur 2-Bed Flat",
+      "description": "Fictional 2-bed rental listing in Mirpur for app testing.",
+      "area": "Mirpur",
+      "address": "Mirpur, Dhaka (sample location)",
+      "latitude": 23.8069,
+      "longitude": 90.3686,
+      "propertyType": "APARTMENT",
+      "bedrooms": 2,
+      "bathrooms": 2,
+      "floorAreaSqFt": 1000,
+      "monthlyRent": 18000,
+      "expenses": {
+        "monthlyServiceCharge": 2500,
+        "monthlyUtilitiesEstimate": 1800,
+        "monthlyParkingFee": 0,
+        "securityDeposit": 36000
+      },
+      "facilities": [
+        "ELEVATOR",
+        "PARKING",
+        "SECURITY"
+      ],
+      "availability": "AVAILABLE",
+      "imageUrls": [],
+      "videoUrl": null,
+      "createdAt": "2026-11-18T08:00:00Z",
+      "updatedAt": "2026-11-19T09:30:00Z"
+    },
+    {
+      "id": "sample-103",
+      "title": "Uttara 3-Bed Flat",
+      "description": "Fictional 3-bed rental listing in Uttara for app testing.",
+      "area": "Uttara",
+      "address": "Uttara, Dhaka (sample location)",
+      "latitude": 23.8759,
+      "longitude": 90.3795,
+      "propertyType": "APARTMENT",
+      "bedrooms": 3,
+      "bathrooms": 2,
+      "floorAreaSqFt": 1250,
+      "monthlyRent": 25000,
+      "expenses": {
+        "monthlyServiceCharge": 3000,
+        "monthlyUtilitiesEstimate": 2200,
+        "monthlyParkingFee": 0,
+        "securityDeposit": 50000
+      },
+      "facilities": [
+        "ELEVATOR",
+        "BALCONY",
+        "SECURITY"
+      ],
+      "availability": "AVAILABLE",
+      "imageUrls": [],
+      "videoUrl": null,
+      "createdAt": "2026-11-18T08:00:00Z",
+      "updatedAt": "2026-11-19T09:30:00Z"
+    },
+    {
+      "id": "sample-104",
+      "title": "Mohammadpur 2-Bed Flat",
+      "description": "Fictional 2-bed rental listing in Mohammadpur for app testing.",
+      "area": "Mohammadpur",
+      "address": "Mohammadpur, Dhaka (sample location)",
+      "latitude": 23.765,
+      "longitude": 90.358,
+      "propertyType": "APARTMENT",
+      "bedrooms": 2,
+      "bathrooms": 2,
+      "floorAreaSqFt": 1000,
+      "monthlyRent": 20000,
+      "expenses": {
+        "monthlyServiceCharge": 2500,
+        "monthlyUtilitiesEstimate": 1800,
+        "monthlyParkingFee": 0,
+        "securityDeposit": 40000
+      },
+      "facilities": [
+        "BALCONY",
+        "SECURITY"
+      ],
+      "availability": "AVAILABLE",
+      "imageUrls": [],
+      "videoUrl": null,
+      "createdAt": "2026-11-18T08:00:00Z",
+      "updatedAt": "2026-11-19T09:30:00Z"
+    },
+    {
+      "id": "sample-105",
+      "title": "Gulshan 1-Bed Flat",
+      "description": "Fictional 1-bed rental listing in Gulshan for app testing.",
+      "area": "Gulshan",
+      "address": "Gulshan, Dhaka (sample location)",
+      "latitude": 23.7925,
+      "longitude": 90.4078,
+      "propertyType": "STUDIO",
+      "bedrooms": 1,
+      "bathrooms": 1,
+      "floorAreaSqFt": 750,
+      "monthlyRent": 45000,
+      "expenses": {
+        "monthlyServiceCharge": 2000,
+        "monthlyUtilitiesEstimate": 1400,
+        "monthlyParkingFee": 0,
+        "securityDeposit": 90000
+      },
+      "facilities": [
+        "SECURITY",
+        "BALCONY"
+      ],
+      "availability": "AVAILABLE",
+      "imageUrls": [],
+      "videoUrl": null,
+      "createdAt": "2026-11-18T08:00:00Z",
+      "updatedAt": "2026-11-19T09:30:00Z"
+    },
+    {
+      "id": "sample-106",
+      "title": "Banani 2-Bed Flat",
+      "description": "Fictional 2-bed rental listing in Banani for app testing.",
+      "area": "Banani",
+      "address": "Banani, Dhaka (sample location)",
+      "latitude": 23.7937,
+      "longitude": 90.4066,
+      "propertyType": "APARTMENT",
+      "bedrooms": 2,
+      "bathrooms": 2,
+      "floorAreaSqFt": 1000,
+      "monthlyRent": 38000,
+      "expenses": {
+        "monthlyServiceCharge": 2500,
+        "monthlyUtilitiesEstimate": 1800,
+        "monthlyParkingFee": 0,
+        "securityDeposit": 76000
+      },
+      "facilities": [
+        "ELEVATOR",
+        "PARKING",
+        "SECURITY"
+      ],
+      "availability": "RENTED",
+      "imageUrls": [],
+      "videoUrl": null,
+      "createdAt": "2026-11-18T08:00:00Z",
+      "updatedAt": "2026-11-19T09:30:00Z"
+    },
+    {
+      "id": "sample-107",
+      "title": "Bashundhara 3-Bed Flat",
+      "description": "Fictional 3-bed rental listing in Bashundhara for app testing.",
+      "area": "Bashundhara",
+      "address": "Bashundhara, Dhaka (sample location)",
+      "latitude": 23.819,
+      "longitude": 90.452,
+      "propertyType": "APARTMENT",
+      "bedrooms": 3,
+      "bathrooms": 2,
+      "floorAreaSqFt": 1250,
+      "monthlyRent": 28000,
+      "expenses": {
+        "monthlyServiceCharge": 3000,
+        "monthlyUtilitiesEstimate": 2200,
+        "monthlyParkingFee": 0,
+        "securityDeposit": 56000
+      },
+      "facilities": [
+        "ELEVATOR",
+        "BALCONY",
+        "SECURITY"
+      ],
+      "availability": "AVAILABLE",
+      "imageUrls": [],
+      "videoUrl": null,
+      "createdAt": "2026-11-18T08:00:00Z",
+      "updatedAt": "2026-11-19T09:30:00Z"
+    },
+    {
+      "id": "sample-108",
+      "title": "Badda 2-Bed Flat",
+      "description": "Fictional 2-bed rental listing in Badda for app testing.",
+      "area": "Badda",
+      "address": "Badda, Dhaka (sample location)",
+      "latitude": 23.78,
+      "longitude": 90.426,
+      "propertyType": "APARTMENT",
+      "bedrooms": 2,
+      "bathrooms": 2,
+      "floorAreaSqFt": 1000,
+      "monthlyRent": 17000,
+      "expenses": {
+        "monthlyServiceCharge": 2500,
+        "monthlyUtilitiesEstimate": 1800,
+        "monthlyParkingFee": 0,
+        "securityDeposit": 34000
+      },
+      "facilities": [
+        "BALCONY",
+        "SECURITY"
+      ],
+      "availability": "AVAILABLE",
+      "imageUrls": [],
+      "videoUrl": null,
+      "createdAt": "2026-11-18T08:00:00Z",
+      "updatedAt": "2026-11-19T09:30:00Z"
+    },
+    {
+      "id": "sample-109",
+      "title": "Rampura 1-Bed Flat",
+      "description": "Fictional 1-bed rental listing in Rampura for app testing.",
+      "area": "Rampura",
+      "address": "Rampura, Dhaka (sample location)",
+      "latitude": 23.761,
+      "longitude": 90.423,
+      "propertyType": "STUDIO",
+      "bedrooms": 1,
+      "bathrooms": 1,
+      "floorAreaSqFt": 750,
+      "monthlyRent": 16000,
+      "expenses": {
+        "monthlyServiceCharge": 2000,
+        "monthlyUtilitiesEstimate": 1400,
+        "monthlyParkingFee": 0,
+        "securityDeposit": 32000
+      },
+      "facilities": [
+        "SECURITY",
+        "BALCONY"
+      ],
+      "availability": "AVAILABLE",
+      "imageUrls": [],
+      "videoUrl": null,
+      "createdAt": "2026-11-18T08:00:00Z",
+      "updatedAt": "2026-11-19T09:30:00Z"
+    },
+    {
+      "id": "sample-110",
+      "title": "Khilgaon 2-Bed Flat",
+      "description": "Fictional 2-bed rental listing in Khilgaon for app testing.",
+      "area": "Khilgaon",
+      "address": "Khilgaon, Dhaka (sample location)",
+      "latitude": 23.75,
+      "longitude": 90.427,
+      "propertyType": "APARTMENT",
+      "bedrooms": 2,
+      "bathrooms": 2,
+      "floorAreaSqFt": 1000,
+      "monthlyRent": 15000,
+      "expenses": {
+        "monthlyServiceCharge": 2500,
+        "monthlyUtilitiesEstimate": 1800,
+        "monthlyParkingFee": 0,
+        "securityDeposit": 30000
+      },
+      "facilities": [
+        "ELEVATOR",
+        "PARKING",
+        "SECURITY"
+      ],
+      "availability": "AVAILABLE",
+      "imageUrls": [],
+      "videoUrl": null,
+      "createdAt": "2026-11-18T08:00:00Z",
+      "updatedAt": "2026-11-19T09:30:00Z"
+    },
+    {
+      "id": "sample-111",
+      "title": "Farmgate 3-Bed Flat",
+      "description": "Fictional 3-bed rental listing in Farmgate for app testing.",
+      "area": "Farmgate",
+      "address": "Farmgate, Dhaka (sample location)",
+      "latitude": 23.756,
+      "longitude": 90.389,
+      "propertyType": "APARTMENT",
+      "bedrooms": 3,
+      "bathrooms": 2,
+      "floorAreaSqFt": 1250,
+      "monthlyRent": 22000,
+      "expenses": {
+        "monthlyServiceCharge": 3000,
+        "monthlyUtilitiesEstimate": 2200,
+        "monthlyParkingFee": 0,
+        "securityDeposit": 44000
+      },
+      "facilities": [
+        "ELEVATOR",
+        "BALCONY",
+        "SECURITY"
+      ],
+      "availability": "AVAILABLE",
+      "imageUrls": [],
+      "videoUrl": null,
+      "createdAt": "2026-11-18T08:00:00Z",
+      "updatedAt": "2026-11-19T09:30:00Z"
+    },
+    {
+      "id": "sample-112",
+      "title": "Lalmatia 2-Bed Flat",
+      "description": "Fictional 2-bed rental listing in Lalmatia for app testing.",
+      "area": "Lalmatia",
+      "address": "Lalmatia, Dhaka (sample location)",
+      "latitude": 23.756,
+      "longitude": 90.365,
+      "propertyType": "APARTMENT",
+      "bedrooms": 2,
+      "bathrooms": 2,
+      "floorAreaSqFt": 1000,
+      "monthlyRent": 26000,
+      "expenses": {
+        "monthlyServiceCharge": 2500,
+        "monthlyUtilitiesEstimate": 1800,
+        "monthlyParkingFee": 0,
+        "securityDeposit": 52000
+      },
+      "facilities": [
+        "BALCONY",
+        "SECURITY"
+      ],
+      "availability": "AVAILABLE",
+      "imageUrls": [],
+      "videoUrl": null,
+      "createdAt": "2026-11-18T08:00:00Z",
+      "updatedAt": "2026-11-19T09:30:00Z"
+    },
+    {
+      "id": "sample-113",
+      "title": "Shyamoli 1-Bed Flat",
+      "description": "Fictional 1-bed rental listing in Shyamoli for app testing.",
+      "area": "Shyamoli",
+      "address": "Shyamoli, Dhaka (sample location)",
+      "latitude": 23.774,
+      "longitude": 90.365,
+      "propertyType": "STUDIO",
+      "bedrooms": 1,
+      "bathrooms": 1,
+      "floorAreaSqFt": 750,
+      "monthlyRent": 19000,
+      "expenses": {
+        "monthlyServiceCharge": 2000,
+        "monthlyUtilitiesEstimate": 1400,
+        "monthlyParkingFee": 0,
+        "securityDeposit": 38000
+      },
+      "facilities": [
+        "SECURITY",
+        "BALCONY"
+      ],
+      "availability": "RENTED",
+      "imageUrls": [],
+      "videoUrl": null,
+      "createdAt": "2026-11-18T08:00:00Z",
+      "updatedAt": "2026-11-19T09:30:00Z"
+    },
+    {
+      "id": "sample-114",
+      "title": "Aftabnagar 2-Bed Flat",
+      "description": "Fictional 2-bed rental listing in Aftabnagar for app testing.",
+      "area": "Aftabnagar",
+      "address": "Aftabnagar, Dhaka (sample location)",
+      "latitude": 23.765,
+      "longitude": 90.447,
+      "propertyType": "APARTMENT",
+      "bedrooms": 2,
+      "bathrooms": 2,
+      "floorAreaSqFt": 1000,
+      "monthlyRent": 21000,
+      "expenses": {
+        "monthlyServiceCharge": 2500,
+        "monthlyUtilitiesEstimate": 1800,
+        "monthlyParkingFee": 0,
+        "securityDeposit": 42000
+      },
+      "facilities": [
+        "ELEVATOR",
+        "PARKING",
+        "SECURITY"
+      ],
+      "availability": "AVAILABLE",
+      "imageUrls": [],
+      "videoUrl": null,
+      "createdAt": "2026-11-18T08:00:00Z",
+      "updatedAt": "2026-11-19T09:30:00Z"
+    },
+    {
+      "id": "sample-115",
+      "title": "Tejgaon 3-Bed Flat",
+      "description": "Fictional 3-bed rental listing in Tejgaon for app testing.",
+      "area": "Tejgaon",
+      "address": "Tejgaon, Dhaka (sample location)",
+      "latitude": 23.763,
+      "longitude": 90.399,
+      "propertyType": "APARTMENT",
+      "bedrooms": 3,
+      "bathrooms": 2,
+      "floorAreaSqFt": 1250,
+      "monthlyRent": 23000,
+      "expenses": {
+        "monthlyServiceCharge": 3000,
+        "monthlyUtilitiesEstimate": 2200,
+        "monthlyParkingFee": 0,
+        "securityDeposit": 46000
+      },
+      "facilities": [
+        "ELEVATOR",
+        "BALCONY",
+        "SECURITY"
+      ],
+      "availability": "AVAILABLE",
+      "imageUrls": [],
+      "videoUrl": null,
+      "createdAt": "2026-11-18T08:00:00Z",
+      "updatedAt": "2026-11-19T09:30:00Z"
+    }
+  ]
+}
